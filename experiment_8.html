@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile Cards - Flexbox</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #ffffff;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            border: 1px solid #000000;
+            padding: 35px 20px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            width: 180px;
+            padding: 20px 15px;
+            text-align: center;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .avatar {
+            width: 55px;
+            height: 55px;
+            background-color: #007bff;
+            color: #ffffff;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-size: 16px;
+            margin: 0 auto 12px auto;
+        }
+
+        .name {
+            font-size: 15px;
+            font-weight: bold;
+            color: #000000;
+            margin-bottom: 5px;
+        }
+
+        .details {
+            font-size: 12px;
+            color: #555555;
+            line-height: 1.5;
+        }
+
+        .student-info {
+            margin-top: 25px;
+            padding-top: 10px;
+            border-top: 1px solid #cccccc;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <div class="avatar">JK</div>
+            <div class="name">Jeet Kumar</div>
+            <div class="details">
+                B.Tech - CSE<br>
+                Roll No: 21CS1007<br>
+                1st Year
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="avatar">AR</div>
+            <div class="name">Asha Rani</div>
+            <div class="details">
+                B.Tech - IT<br>
+                Roll No: 21IT1012<br>
+                1st Year
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="avatar">RK</div>
+            <div class="name">Rohit Kumar</div>
+            <div class="details">
+                B.Tech - ECE<br>
+                Roll No: 21EC1009<br>
+                1st Year
+            </div>
+        </div>
+    </div>
+
+    <div class="student-info">
+        <b>Name:</b> Prachi Goel<br>
+        <b>Admission number:</b> 2026B15310012<br>
+        <b>Branch/Section:</b> CSE AIML / 4
+    </div>
+
+</body>
+</html>
