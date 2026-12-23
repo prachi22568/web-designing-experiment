@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Menu - Experiment 7</title>
+    <style>
+        body {
+            font-family: "Times New Roman", serif;
+            margin: 15px;
+        }
+
+        .container {
+            border: 1px solid #000000;
+            padding: 6px;
+        }
+
+        /* block for full-width header */
+        .header {
+            display: block;
+            background-color: #d3d3d3;
+            text-align: center;
+            padding: 12px;
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+
+        /* inline for text element within a line */
+        .highlight {
+            display: inline;
+            color: #d9534f;
+        }
+
+        /* inline-block for horizontal menu items */
+        .nav-inline-block {
+            margin-bottom: 8px;
+        }
+
+        .nav-inline-block a {
+            display: inline-block;
+            background-color: #add8e6;
+            color: #000000;
+            text-decoration: none;
+            padding: 5px 8px;
+            margin-right: 4px;
+            font-size: 14px;
+        }
+
+        /* float for arranging navigation links side by side */
+        .nav-float a {
+            float: left;
+            background-color: #90ee90;
+            color: #000000;
+            text-decoration: none;
+            padding: 5px 8px;
+            margin-right: 6px;
+            font-size: 14px;
+        }
+
+        /* clear to prevent content overlap after floated elements */
+        .clear {
+            clear: both;
+        }
+
+        .student-info {
+            margin-top: 25px;
+            padding-top: 10px;
+            border-top: 1px solid #cccccc;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            My <span class="highlight">Website</span> Navigation
+        </div>
+
+        <div class="nav-inline-block">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="nav-float">
+            <a href="#">Dashboard</a>
+            <a href="#">Profile</a>
+            <a href="#">Messages</a>
+            <a href="#">Logout</a>
+        </div>
+
+        <div class="clear"></div>
+    </div>
+
+    <div class="student-info">
+        <b>Name:</b> Prachi Goel<br>
+        <b>Admission number:</b> 2026B15310012<br>
+        <b>Branch/Section:</b> CSE AIML / 4
+    </div>
+
+</body>
+</html>
